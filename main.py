@@ -4,6 +4,7 @@
 Writes a single system-prompt line (under 200 characters) targeting a real
 coding-agent failure mode: claiming work done without a verification loop.
 Pure standard library, no network, deterministic output.
+Output: 156 characters, under the 200-character cap.
 """
 
 import os
